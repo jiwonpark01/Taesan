@@ -1,0 +1,54 @@
+.display-font {
+  font-family: var(--font-space-grotesk), sans-serif;
+}
+
+.soft-card {
+  background: var(--surface);
+  backdrop-filter: blur(16px);
+  box-shadow: var(--shadow);
+}
+
+.mountain-grid {
+  background-image:
+    linear-gradient(rgba(23, 49, 77, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(23, 49, 77, 0.04) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.mountain-ridge {
+  clip-path: polygon(0 84%, 12% 68%, 25% 76%, 38% 52%, 52% 70%, 66% 46%, 79% 64%, 92% 38%, 100% 50%, 100% 100%, 0 100%);
+}
+
+.scenic-backdrop {
+  position: relative;
+  overflow: hidden;
+}
+
+.scenic-backdrop::before {
+  content: "";
+  position: absolute;
+  inset: auto -6% -5% -6%;
+  height: 34%;
+  background: linear-gradient(180deg, rgba(244, 116, 59, 0.12), rgba(23, 49, 77, 0.18));
+  clip-path: polygon(0 100%, 0 78%, 10% 68%, 18% 74%, 28% 54%, 38% 70%, 49% 44%, 61% 62%, 73% 36%, 84% 57%, 92% 42%, 100% 50%, 100% 100%);
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+.scenic-backdrop::after {
+  content: "";
+  position: absolute;
+  inset: auto -8% -8% -8%;
+  height: 25%;
+  background: linear-gradient(180deg, rgba(23, 49, 77, 0.08), rgba(23, 49, 77, 0.2));
+  clip-path: polygon(0 100%, 0 82%, 12% 74%, 22% 82%, 34% 58%, 46% 73%, 57% 50%, 69% 68%, 81% 46%, 92% 60%, 100% 54%, 100% 100%);
+  pointer-events: none;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(244, 116, 59, 0.24), transparent 26%),
+    radial-gradient(circle at top right, rgba(23, 49, 77, 0.18), transparent 32%),
+    radial-gradient(circle at bottom center, rgba(107, 146, 132, 0.16), transparent 30%),
+    linear-gradient(180deg, #fdfaf4 0%, #f7efdf 100%);
+}
